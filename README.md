@@ -28,7 +28,7 @@ See [asset credits and licenses](credits.txt) for the car, third-party models, s
 
 ## Development
 
-The committed `index.html`, `bundle.js` and `scene/` files work directly from a static server. GitHub Pages serves the root of `main`.
+The committed `index.html`, `bundle.js` and `scene/` files work directly from a static server. GitHub Pages serves the root of `gh-pages`. To deploy a tested build, commit the updated bundle and assets to `main`, then run `git push origin main main:gh-pages`.
 
 Run `npm ci` and `npm run build` with Node.js and Python 3 installed. The build updates the browser bundle and produces a local preview in `live/` and a self-contained `../Passo-Alto.html`. Use `npm start` to serve the preview on port 3000.
 
