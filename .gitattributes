@@ -1,0 +1,6 @@
+bundle.js -diff linguist-generated
+scene/draco_wasm_wrapper.js -diff linguist-vendored
+*.glb binary
+*.bin binary
+*.hdr binary
+*.wasm binary

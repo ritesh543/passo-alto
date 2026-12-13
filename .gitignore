@@ -1,0 +1,11 @@
+node_modules/
+live/
+assets/
+scene/boulder_01.*
+scene/textures/boulder_01_*
+scene/probe.bin
+__pycache__/
+.env
+.env.*
+*.log
+.DS_Store
